@@ -1,0 +1,6 @@
+{
+  "name": "Graines d'Étoiles",
+  "description": "IA Spirituelle : Connaissance de soi, Numérologie, Astrologie et Évolution. Premium SaaS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

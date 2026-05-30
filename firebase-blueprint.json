@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "user": {
+      "title": "User Profile",
+      "description": "Stores user profile and subscription status",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase user ID" },
+        "email": { "type": "string", "description": "User email address" },
+        "name": { "type": "string", "description": "User's preferred name" },
+        "birthDate": { "type": "string", "description": "YYYY-MM-DD" },
+        "birthTime": { "type": "string" },
+        "birthCity": { "type": "string" },
+        "birthCountry": { "type": "string" },
+        "subscriptionPlan": { "type": "string", "enum": ["free", "premium", "premium_plus"] },
+        "stripeCustomerId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "subscriptionPlan", "createdAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": { "$ref": "#/entities/user" },
+      "description": "User documents containing profile and subscription state"
+    }
+  }
+}
